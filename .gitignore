@@ -1,0 +1,24 @@
+# Build output
+/target/
+
+# Eclipse/IDE files
+/.classpath
+/.project
+/.settings/
+/.idea/
+*.iml
+
+# Java
+*.class
+*.log
+
+# Local DB credentials and generated persistence (do NOT commit)
+# This project stores JDBC credentials in persistence.xml for local development.
+# Keep the example/template in the repo and ignore the real file with secrets.
+/src/main/resources/META-INF/persistence.xml
+/target/classes/META-INF/persistence.xml
+
+# Environment files and local overrides
+.env
+db.properties
+
